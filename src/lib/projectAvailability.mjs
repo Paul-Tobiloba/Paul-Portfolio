@@ -11,11 +11,12 @@ const approvedWalkthroughs = new Map();
 export function projectAvailability(project) {
   const liveUrl = publicSites.get(project.slug) ?? null;
   const videoUrl = approvedWalkthroughs.get(project.slug) ?? null;
+  const inProgress = project.status === 'In progress';
   const hasGallery = Array.isArray(project.projectImg) ? project.projectImg.length > 0 : Boolean(project.image);
   const isLab = project.slug === 'sign-in-triage-lab';
   const isPrivate = project.slug === 'reconciliation-rpa';
   return {
-    liveUrl, videoUrl, hasGallery, isLab,
-    label: isLab ? 'Synthetic lab' : liveUrl ? 'Public website' : isPrivate ? 'Private deployment' : videoUrl ? 'Walkthrough available' : hasGallery ? 'Gallery available' : 'Case study available',
+    liveUrl, videoUrl, hasGallery, isLab, inProgress,
+    label: isLab ? 'Synthetic lab' : inProgress ? 'In progress · capstone' : liveUrl ? 'Public website' : isPrivate ? 'Private deployment' : videoUrl ? 'Walkthrough available' : hasGallery ? 'Gallery available' : 'Case study available',
   };
 }

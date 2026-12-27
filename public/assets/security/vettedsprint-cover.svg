@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">VettedSprint</title>
+  <desc id="description">Cover for the VettedSprint case study: building security into a skills assessment and talent verification platform. In progress.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#41735b" opacity=".4"/>
+    </pattern>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#142b22"/>
+      <stop offset="1" stop-color="#090e0c"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#background)" d="M0 0h960v600H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v600H0z"/>
+  <rect x="36" y="36" width="888" height="528" rx="22" fill="#101b16" stroke="#355343" stroke-width="2"/>
+  <path d="M72 89h26" stroke="#9bf4b9" stroke-width="3"/>
+  <text x="114" y="96" fill="#9bf4b9" font-family="monospace" font-size="21" letter-spacing="2">CAPSTONE / SECURITY BY DESIGN</text>
+  <rect x="704" y="70" width="184" height="38" rx="19" fill="none" stroke="#e5c486" stroke-width="2"/>
+  <text x="796" y="96" fill="#e5c486" font-family="monospace" font-size="18" text-anchor="middle" letter-spacing="1">IN PROGRESS</text>
+
+  <text x="72" y="190" fill="#edf4ee" font-family="system-ui, sans-serif" font-size="64" font-weight="700">VettedSprint</text>
+  <text x="74" y="238" fill="#aebfb4" font-family="system-ui, sans-serif" font-size="28">Security for a talent verification platform.</text>
+
+  <g fill="#17251e" stroke="#324c3c" stroke-width="2">
+    <rect x="72" y="292" width="252" height="64" rx="12"/>
+    <rect x="354" y="292" width="252" height="64" rx="12"/>
+    <rect x="636" y="292" width="252" height="64" rx="12"/>
+    <rect x="72" y="376" width="252" height="64" rx="12"/>
+    <rect x="354" y="376" width="252" height="64" rx="12"/>
+    <rect x="636" y="376" width="252" height="64" rx="12"/>
+  </g>
+  <g fill="#edf4ee" font-family="monospace" font-size="22" text-anchor="middle">
+    <text x="198" y="331">Architecture</text>
+    <text x="480" y="331">RBAC</text>
+    <text x="762" y="331">Identity</text>
+    <text x="198" y="415">Data isolation</text>
+    <text x="480" y="415">CI/CD security</text>
+    <text x="762" y="415">Monitoring</text>
+  </g>
+
+  <g fill="none" stroke="#9bf4b9" stroke-width="3">
+    <rect x="72" y="476" width="26" height="22" rx="4"/>
+    <path d="M78 476v-7a7 7 0 0 1 14 0v7"/>
+  </g>
+  <text x="114" y="496" fill="#aebfb4" font-family="system-ui, sans-serif" font-size="22">Application security · IAM · DevSecOps · Security architecture</text>
+</svg>

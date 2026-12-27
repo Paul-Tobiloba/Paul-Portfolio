@@ -2,6 +2,7 @@ import { neon } from "@neondatabase/serverless";
 import { projects as fallbackProjects } from "../data/projects";
 import { signInLab } from "../data/securityLab.mjs";
 import { kodeArcade } from "../data/kodeArcade.mjs";
+import { vettedSprint } from "../data/vettedSprint.mjs";
 
 let sql;
 
@@ -48,6 +49,9 @@ const normalizeProjectShape = (project) => ({
     : project.image
       ? [normalizeAssetPath(project.image)]
       : [],
+  excerpt: project.excerpt ?? null,
+  status: project.status ?? null,
+  caseStudy: project.caseStudy ?? null,
 });
 
 const attachNextProject = (projects) => {
@@ -67,7 +71,7 @@ const attachNextProject = (projects) => {
   }));
 };
 
-const builtInProjects = [signInLab, kodeArcade];
+const builtInProjects = [vettedSprint, signInLab, kodeArcade];
 const builtInSlugs = new Set(builtInProjects.map(project => project.slug));
 const normalizeProjects = (projects) => attachNextProject([
   ...builtInProjects,

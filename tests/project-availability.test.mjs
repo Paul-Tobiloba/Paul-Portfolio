@@ -26,3 +26,11 @@ test('an approved public website and a synthetic lab have distinct destinations'
   assert.equal(lab.hasGallery, false);
   assert.equal(lab.label, 'Synthetic lab');
 });
+
+test('an in-progress case study is labelled as ongoing work', () => {
+  const ongoing = projectAvailability({ slug: 'vettedsprint', status: 'In progress', projectImg: [] });
+  assert.equal(ongoing.inProgress, true);
+  assert.equal(ongoing.label, 'In progress · capstone');
+  assert.equal(ongoing.hasGallery, false);
+  assert.equal(ongoing.liveUrl, null);
+});
