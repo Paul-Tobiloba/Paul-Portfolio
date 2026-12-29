@@ -86,7 +86,7 @@ function Header({ home }) {
   </>;
 }
 
-export default function PortfolioShell({ children, home = false, title = "Paul Tobiloba | Cybersecurity & Automation", description = "Cybersecurity intern with an automation engineering background, pursuing entry-level SOC analyst and cloud security roles. Explore Paul Tobiloba's work and experience." }) {
+export default function PortfolioShell({ children, home = false, title = "Paul Tobiloba | Cybersecurity & Automation", description = "Cybersecurity analyst and AI solutions engineer with five years of process automation experience. Explore Paul Tobiloba's security labs, automation and web projects." }) {
   const ground = useRef(null);
   const animation = useRef(0);
   useEffect(() => () => cancelAnimationFrame(animation.current), []);
@@ -104,6 +104,7 @@ export default function PortfolioShell({ children, home = false, title = "Paul T
     <Head>
       <title>{title}</title><meta name="description" content={description} /><meta name="theme-color" content="#090E0C" />
       <meta property="og:title" content={title} /><meta property="og:description" content={description} />
+      <meta name="twitter:card" content="summary" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} />
       <style>{`html{scroll-behavior:smooth;scrollbar-color:#2b3c30 #090e0c}body{margin:0;background:#090e0c} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}`}</style>
       <link rel="preload" href={`${ASSETS}/manrope-400.ttf`} as="font" type="font/ttf" crossOrigin="anonymous" />
       <link rel="preload" href={`${ASSETS}/manrope-500.ttf`} as="font" type="font/ttf" crossOrigin="anonymous" />
